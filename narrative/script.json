@@ -1,0 +1,42 @@
+{
+    "intro_sequence": {
+        "lines": [
+            "Narrador: El invierno llegó antes de lo esperado a la cabaña.",
+            "Narrador: La chimenea se estaba apagando y el frío comenzaba a entrar por las rendijas.",
+            "Narrador: 'Necesito leña seca', pensó la niña. 'Antes de que la noche caiga por completo'."
+        ]
+    },
+    "forest_intro": {
+        "lines": [
+            "Narrador: El bosque se sentía más frío con cada paso.",
+            "Niña: Brrr... tengo que llegar a casa pronto.",
+            "Narrador: El viento soplaba fuerte, levantando la nieve."
+        ]
+    },
+    "npc_encounter": {
+        "lines": [
+            "Lobo: Vaya, vaya... Qué ramitas tan crujientes.",
+            "Niña: ¡Oh! ¿Quién está ahí?",
+            "Lobo: Solo un viejo lobo con las patas congeladas.",
+            "Lobo: ¿Me darías una rama para mi fogata?",
+            "Niña: (Piensa: Solo tengo las justas para mi abuelita...)"
+        ]
+    },
+    "decision_response": {
+        "give_wood": "Lobo: ¡Gracias, pequeña! Que el viento sople a tu favor.",
+        "keep_wood": "Lobo: Entiendo... El invierno nos vuelve egoístas a todos."
+    },
+    "ending_sequence": {
+        "good": [
+            "Narrador: Gracias a tu generosidad, el bosque parecía menos hostil.",
+            "Narrador: Llegaste a casa con el corazón cálido.",
+            "Narrador: La bondad es un fuego que también calienta.",
+            "Narrador: FIN."
+        ],
+        "neutral": [
+            "Narrador: Llegaste a casa y encendiste la chimenea rápidamente.",
+            "Narrador: Fue una noche dura, pero sobreviviste.",
+            "Narrador: FIN."
+        ]
+    }
+}
